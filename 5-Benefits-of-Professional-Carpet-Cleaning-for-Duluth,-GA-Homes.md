@@ -6,7 +6,7 @@ I have seen how carpets add warmth, comfort and style to any home. Carpets can a
 
 **1. Improves Indoor Air Quality**
 
-Carpet fibres can trap dust, pollen, pet dander and other particles that circulate through your home. When carpet fibres accumulate these contaminants, carpet may affect indoor air quality. [**Professional Carpet Cleaning**](https://www.google.co.in/search?q=Fresh+Cleaning+Solutions&ludocid=8351487314645504481&lpsid=CIHM0ogKEKqukPPr3LTVdw&source=sh/x/loc/post/m1/1&lsig=AB86z5XtJxXsKTaZRx-aLdTeWe43&shem=epsd1,rimspwouoe&shndl=-1&kgs=c7a30f9bd2250ef8&utm_source=epsd1,rimspwouoe,sh/x/loc/post/m1/1) removes embedded debris that ordinary vacuuming may leave behind. Scheduling routine carpet cleaning can help create a more comfortable indoor environment for your household.
+Carpet fibres can trap dust, pollen, pet dander and other particles that circulate through your home. When carpet fibres accumulate these contaminants, carpet may affect indoor air quality. [**Professional Carpet Cleaning**](https://www.google.com/search?q=Fresh+Cleaning+Solutions&ludocid=8351487314645504481&lpsid=CIHM0ogKEKqukPPr3LTVdw&source=sh/x/loc/post/m1/1&lsig=AB86z5XtJxXsKTaZRx-aLdTeWe43&shem=epsd1,rimspwouoe&shndl=-1&kgs=c7a30f9bd2250ef8&utm_source=epsd1,rimspwouoe,sh/x/loc/post/m1/1) removes embedded debris that ordinary vacuuming may leave behind. Scheduling routine carpet cleaning can help create a more comfortable indoor environment for your household.
 
 **2. Extends Carpet Life**
 
