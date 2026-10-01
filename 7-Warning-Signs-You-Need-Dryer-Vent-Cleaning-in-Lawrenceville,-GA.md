@@ -1,5 +1,7 @@
 A dryer makes laundry faster and more convenient. A clogged vent can reduce efficiency and create unnecessary safety concerns. Over time, lint and debris can accumulate inside the vent system, restricting airflow and forcing the appliance to work harder. If you notice changes in your dryer's performance, it may be time to schedule [**Dryer Vent Cleaning Lawrenceville GA**](https://freshcleaningsolutions.net/service-areas/air-duct-dryer-vent-cleaning-in-lawrenceville/) homeowners can rely on.
 
+![alt](https://substackcdn.com/image/fetch/$s_!bQdT!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38b91236-17d4-41a0-9e27-bda3b0fabd0a_1024x741.jpeg)
+
 **1. Clothes Take Longer to Dry**
 
 One of the common warning signs is longer drying times. If clothes that normally require one cycle now need two or more, restricted airflow may be the cause. A buildup of lint inside the vent prevents moist air from escaping efficiently, making each cycle less effective.
